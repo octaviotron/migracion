@@ -1,4 +1,4 @@
-# Migrando a Software Libre
+# Resistencia al Cambio y Motivación
 
 Por: Octavio Rossell Tabet, CC-BY-ND `<octavio@gnu.org.ve>`
 

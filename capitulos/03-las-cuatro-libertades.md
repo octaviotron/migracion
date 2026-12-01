@@ -1,4 +1,4 @@
-# Migrando a Software Libre
+# Las Cuatro Libertades
 
 **Introducción: Definición Ampliada de Software Libre**
 
