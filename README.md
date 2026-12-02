@@ -8,8 +8,15 @@ Manual técnico para planificar y ejecutar la migración de una organización a 
 
 ## Estructura
 
-- `capitulos/` — capítulos del libro en Markdown (fuente viva).
-- En la raíz se publica el PDF compilado del libro.
+El libro se organiza en partes:
+
+- **Preliminares:** Portada, Dedicatoria, Agradecimientos, Índice.
+- **Primera Parte — A modo de Introducción**
+- **Segunda Parte — Antes de Migrar**
+- **Tercera Parte — Migración**
+- **Anexos** y **Finales** (Glosario, Sobre el autor, Bibliografía).
+
+Los capítulos viven en `capitulos/` (Markdown). En la raíz se publica el PDF compilado del libro.
 
 ## Contenido
 

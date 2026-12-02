@@ -1,5 +1,5 @@
 
-# tips
+# Tips
 
 
 *  **Involucre a sus usuarios**: El Software Libre es participativo por naturaleza. Cada uno de los usuarios es un sujeto que puede formar parte activa en los procesos inherentes a su actividad e intereses o necesidades en su uso cotidiano de la informática: aunque un usuario no sea programador o administrador de redes, es la persona que usa regularmente los sistemas y puede opinar con propiedad dónde ha observado cuellos de botella o dónde ha detectado carencia de funcionalidades que pueden optimizar los procesos de la organización. 

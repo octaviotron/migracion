@@ -41,5 +41,5 @@ El proceso de instalación del Sistema Operativo junto a las modificaciones nece
 
 1) Se hace una instalación del sistema base y se corre un script que realice las adaptaciones
 
-2) Se construye un instalador a la medida (a veces llamado "semilla") que incluya e implemente estas variaciones. Hay varias maneras de hacer esto, ya sea modificando [Debian Installer](https///wiki.debian.org/DebianInstaller) o haciendo copias instalables de una estación modelo con herramientas como [SystemBack](https///launchpad.net/systemback)
+2) Se construye un instalador a la medida (a veces llamado "semilla") que incluya e implemente estas variaciones. Hay varias maneras de hacer esto, ya sea modificando [Debian Installer](https://wiki.debian.org/DebianInstaller) o haciendo copias instalables de una estación modelo con herramientas como [SystemBack](https://launchpad.net/systemback)
 

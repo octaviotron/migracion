@@ -6,7 +6,7 @@ El Software que no es Libre se le llama “Privativo” porque priva a los usuar
 
 Llamar al software que no es libre “Software Propietario” puede ser engañoso, pues Software Libre tiene también sus propietarios y las licencias libres defienden sus derechos de autor; estos autores, los desarrolladores de Software Libre, deciden que tú también puedes usarlo, copiarlo, estudiarlo y compartir cualquier modificación.
 
-### El Software 99.9% Libre no existe en la práctica 
+### El Software 99.9% Libre no existe en la práctica
 
 Algunas veces es visto como poco importante incluir o mezclar componentes privativos con Software Libre y por tanto creer que por constituir el 0.01% o menos del total del software esto impacta en igual magnitud despreciable de influencia en los beneficios, seguridades y libertades del usuario.
 
@@ -14,7 +14,7 @@ Un binario colocado estratégicamente dentro de un sistema operativo, puede albe
 
 Asimismo un componente privativo del menor tamaño posible que se pueda construir, puede tener en su licencia condiciones que limiten, anulen o impidan las libertades en el resto del sistema. Por ejemplo, un ejecutable fundamental para el funcionamiento del sistema que tenga restricciones de copia o que sólo funcione actualizando una suscripción.
 
-# El problema del Software Privativo
+## El problema del Software Privativo
 
 El Software que no es Libre puede contener alguna de estas condiciones no deseadas:
 
@@ -22,7 +22,7 @@ El Software que no es Libre puede contener alguna de estas condiciones no desead
 * Anulación de la Privacidad
 * Creacion de Puertas Traseras
 
-No todo el Software Privativo tiene estas características, pero pueden ocultarlas y es casi imposible y muy difícil distinguir cuál programa privativo las oculta y cual no. Para mayor información se pueden revisar el reporte de estas funciones [detectadas y demostradas](https///www.gnu.org/malware/) por la comunidad del Proyecto GNU.
+No todo el Software Privativo tiene estas características, pero pueden ocultarlas y es casi imposible y muy difícil distinguir cuál programa privativo las oculta y cual no. Para mayor información se pueden revisar el reporte de estas funciones [detectadas y demostradas](https://www.gnu.org/malware/) por la comunidad del Proyecto GNU.
 
 Veamos en detalle a cada una:
 
@@ -51,7 +51,7 @@ Fuente: https://www.npr.org/templates/story/story.php?storyId=106989048
 Cabe añadir la observación que ese mismo producto de Amazon también contiene una restricción de funcionalidades, explicada anteriormente en este capítulo, pues impide a los usuarios intercambiar libros, lo cual es y ha sido siempre una práctica común y natural entre los lectores.
 
 
-# ¿Open Source? ¿Código Abierto?
+## ¿Open Source? ¿Código Abierto?
 
 Hay una definición de Software llamada "Open Source", en español "Código Abierto", que está tan intrínsecamente vinculado como fundamentalmente diferenciado de lo que es el Software Libre.
 

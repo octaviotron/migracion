@@ -51,13 +51,13 @@ Encontrará posteriormente consejos para separar en distintos estados cada tecno
 
 Esto asegurará la continuidad operativa y dará mayores certezas sobre qué componentes y configuraciones son idóneas, seguras y estables para su continuidad operativa.
 
-**6) Implementación en Producción**
+**7) Implementación en Producción**
 
 Escale progresivamente. Cuando implemente un nuevo sistema o componente, observe su funcionamiento en un numero inicialmente reducido de casos. Migre siempre un conjunto reducido y manejable de estaciones de trabajo o usuarios del sistema que le garanticen estabilidad suficiente para ir ampliando el radio de acción.
 
 Migre primero lo más fácil. El proceso de migración debe comenzar por la migración de sistemas que tengan un bajo impacto operativo en el funcionamiento total de la organización. En muchos casos un buen número de las computadoras de una red realizan actividades en programas comunes que migrados a Software Libre no representarán mayor diferencia de rendimiento y funcionalidad en sus labores cotidianas ni de la continuidad operativa de la organización.
 
-**7) Documentación**
+**8) Documentación**
 
 Documente todo: de este factor dependerá en gran medida la optimización de los esfuerzos en la migración. En un sistema (una WiKi es uno de ellos) se deben ir recopilando todas las informaciones pertinentes a los procesos, logros, resolución de problemas y datos que sean de relevancia para la generación de la documentación final del proceso. Si esto se cumple, es decir, si se documentan todos los procesos y las actividades realizadas se tendrá un espacio donde se puedan consultar las configuraciones, topologías, soluciones y demás datos importantes para el futuro mantenimiento o escalabilidad de los sistemas de información de la organización migrada. 
 

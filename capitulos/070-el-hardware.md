@@ -44,13 +44,13 @@ Es importante identificar y conocer cada dispositivo de hardware que conforma la
 *  Módulo del Kernel (si aplica)
 *  Arquitectura (si aplica)
 
-Es posible usar un sistema en Software Libre como [OSC Inventory](https///www.ocsinventory-ng.org/en/) para acopiar de manera rápida y ordenada la mayor parte de esta información.
+Es posible usar un sistema en Software Libre como [OSC Inventory](https://www.ocsinventory-ng.org/en/) para acopiar de manera rápida y ordenada la mayor parte de esta información.
 
-## Clasificación 
+## Clasificación
 
 Una vez obtenidos estos datos, se recomienda añadir la categoría "compatibilidad" a cada componente encontrado, determinando luego de probar el comportamiento de cada uno en un Sistema con Kernel Linux:
 
-*  **Hardware Compatible**: Funciona con [Linux-Libre](https///www.fsfla.org/ikiwiki/selibre/linux-libre/), es decir, no requiere ningún módulo privativo o "blob" oculto. Ejemplo: cualquier teclado o mouse genérico.
+*  **Hardware Compatible**: Funciona con [Linux-Libre](https://www.fsfla.org/ikiwiki/selibre/linux-libre/), es decir, no requiere ningún módulo privativo o "blob" oculto. Ejemplo: cualquier teclado o mouse genérico.
 
 *  **Hardware Privativo**:
     * **Tipo A**: Hardware en el cual algunas funcionalidades sólo se acceden mediante el uso de componentes privativos y sin ellos el funcionamiento es parcial. Ej: tarjetas de Video que sólo aceleran con el driver privativo o algunas NIC cuya velocidad es 10/100/1000 con driver privativo y 10/100 sin él. 

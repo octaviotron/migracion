@@ -2,9 +2,9 @@
 
 **Introducción: Definición Ampliada de Software Libre**
 
-Por: Octavio Rossell Tabet, CC-BY-ND `<octavio@gnu.org.ve>`
+Por: Octavio Rossell Tabet, CC-BY-ND `<octavio.rossell@gmail.com>`
 
-Según su [definición oficial](https///www.gnu.org/philosophy/free-sw.es.html), "Software Libre" es aquel programa el cual respeta las libertades de los usuarios y otorga a quien lo usa el control de su informática y la privacidad de sus datos. Cuando se dice “usuarios”, el término se aplica indistintamente tanto a individuos, como a grupos (instituciones, organizaciones o empresas) y países.
+Según su [definición oficial](https://www.gnu.org/philosophy/free-sw.es.html), "Software Libre" es aquel programa el cual respeta las libertades de los usuarios y otorga a quien lo usa el control de su informática y la privacidad de sus datos. Cuando se dice “usuarios”, el término se aplica indistintamente tanto a individuos, como a grupos (instituciones, organizaciones o empresas) y países.
 
 Estas libertades que se respetan a esos “usuarios” son:
 
@@ -25,20 +25,20 @@ Llamada "libertad de uso", pues es la que garantiza que todo software que tenga 
 
 En algunos casos, el software que no es libre contiene cláusulas en sus licencias que impiden o penalizan el uso de sus programas en determinadas ubicaciones goegráficas. Por ejmplo, si analizamos las condiciones de uso de los productos de la empresa Oracle, podremos ver que su uso está prohibido en algunos países,  específicamente la Base de Datos Oracle 10g dice explícitamente antes de aceptar los términos de la licencia "I am not a citizen, national or resident of, and am not under the control of, the government of: Cuba, Iran, Sudan, Iraq, Libya, North Korea, Syria, nor any other country to which the United States has prohibited export."
 
-<img src='/imgs/oracle01.png' width='400'>
-<img src='/imgs/oracle02.png' width='400'>
+![Licencia de Oracle](imgs/oracle01.png)
+![Licencia de Oracle (2)](imgs/oracle02.png)
 
 **Sin Restricciones por Cantidad de Usuarios**
 
 Un programa Libre permite que cualquer cantidad de usuarios lo ejecuten simultáneamente, mientras la capacidad del computador lo permita y mientras el código esté hecho para aceptar esta funcionalidad. Muchos programas privaivos (pudiésemos afirmar que casi todos) limitan mediante sus licencias y mediante algoritmos internos del código que se pueda disfrutar de sus funcionalidades desde múltiples instancias o clientes. Por ejemplo, el producto "Maximo" de la empresa IBM dice en su acuerdo de licencia: "Licensee's ownership of Express Use Concurrent User Licenses cannot exceed a ratio of 8 licenses to 1 Authorized User License of Maximo Asset Management or Industry Solution."
 
-<img src='/imgs/ibm01.png' width='400'>
+![Licencia de IBM Maximo](imgs/ibm01.png)
 
 **Sin Restricciones por tipo de Hardware**
 
 En muchos casos el Software que no es libre limita su uso al tipo de hardware o "arquitectura" en donde puede ser o no ejecutado. Esto es, hay que adquirir el producto para un tipo específico de procesador en el cual se ejecutará y no es posible poder usarlo en una distinta, incluso si el código del programa pudiese hacerlo, ya que en muchas ocasiones se provee un producto que está restringido para una u otra arquitectura. Como ejemplo, tenemos los productos de la empresa Microsoft, cuyo Sistema Operativo Windows 10 dice en su acuerdo de licencia: "If when acquiring the software you were provided with multiple versions (such as 32-bit and 64-bit versions), you may install and activate only one of those versions at a time."
 
-<img src='/imgs/microsoft01.png' width='400'>
+![Licencia de Windows 10](imgs/microsoft01.png)
 
 **Otras Limitaciones de Uso**
 
@@ -106,7 +106,7 @@ Estamos usando un procesador de palabras para enseñar a niños a usar un comput
 
 Es muy probable que en esa situación el sistema no tenga los menúes y diálogos en su idioma. Si es un procesador de palabras hecho en Software Libre (LibreOffice, por ejemplo) no sólo es posible añadirle el soporte para su idioma (llamdado técnicamente "localización de lenguaje"), sino que además está documentado cómo hacerlo.
 
-<img src='/imgs/libreoffice01.png' width='400'>
+![LibreOffice](imgs/libreoffice01.png)
 
 Otro ejemplo, mas común que el anterior, es tener un programa al cual queremos personalizarle el tema visual y adaptarlo para identificarlo con la imagen corporativa de nuestro proyecto, organización o empresa. Con Software Libre esto es muy Sencillo.
 

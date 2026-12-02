@@ -18,11 +18,11 @@ De cada programa o componente se recomienda contar con la siguiente información
 *  Cantidad de usuarios que lo requieren instalado y configurado sus escritorios
 *  Nivel de dependencia para la continuidad operativa o desempeño de algún proceso importante en la organización (del 1 al 5 donde 1 es sin impacto alguno)
 
-# Clasificación del Software 
+## Clasificación del Software
 
 La identificación previa del universo de programas y sistemas permitirá clasificar cada componente de software existente y el criterio de mayor importancia para agruparlo es según su condición para ser migrado, a saber:
 
-## Software Descartable 
+## Software Descartable
 
 La primera condición que se debe observar en cualquier software es si tiene pertinencia o no en un proceso de migración. Hay componentes de software que deben ser excluidos e ignorados en las posteriores actividades. Es el caso de Defragmentadores, Editores de Registro, Limpiadores del Disco y demás herramientas que no aplican ni se requieren en GNU/Linux.
 
@@ -30,11 +30,11 @@ Otro caso es el de los AntiVirus. Si bien es cierto que existe código malicioso
 
 Finalmente, la lista de software existente en los escritorios de trabajo podrá contener elementos como juegos que seguramente no requerirán migrarse (salvo en excepciones como en escritorios destinados al uso de niños o terapias cognitivas) así como otros componentes descartables para el resto del proceso como malware, spyware, virus, troyanos y demás elementos similares. 
 
-## Software Libre 
+## Software Libre
 
 Es bastante frecuente que existan componentes de Software Libre usados en los sistemas, lo cual requiere poca o ninguna atención especial a la hora de usarlos posteriormente en un escritorio migrado al Sistema Operativo GNU/Linux. Un caso insigne es el navegador web (Firefox) o reproductores multimedia (VLC).
 
-## Software Compatible 
+## Software Compatible
 
 Existen casos donde no es necesario o al menos no es obligatorio evaluar una alternativa que sustituya alguna herramienta o programa pues estos pueden ser instalados en GNU/Linux ofreciendo las mismas funcionalidades, mostrando los mismos elementos de su interfaz gráfica.
 
@@ -42,7 +42,7 @@ Existen muchas herramientas que tienen disponibles versiones ejecutables o insta
 
 Esta categoría sólo requiere una prueba que confirme la compatibilidad del instalador con la distribución usada y que verifique su correcto funcionamiento.
 
-## Software Sustituible 
+## Software Sustituible
 
 Esta categoría comprende los programas que aunque no están disponibles para instalarse y funcionar en GNU/Linux, tienen un sustituto que puede leer algún tipo de archivo en común del Software Privativo correspondiente. A veces el tipo de archivos nativos pueden ser procesados y en otras oportunidades se necesitará pasarlos a un formato intermedio para la conversión.
 
@@ -51,11 +51,11 @@ Es común que existan múltiples alternativas en Software Libre para implementar
 Los elementos comunes en cualquier lista del Software Privativo que puede ser sustituido se compone con los componentes básicos de Software en una estación de trabajo o computador portátil:
 
 
-*  **Sistema Operativo**: Entre las distribuciones de GNU/Linux [evaluadas](octaviotron/articulos/migracion/evaluacion/escritorios), la última versión estable de Debian (9 Stretch) es la alternativa que obtuvo mejor calificación y es aquella que puede instalarse sin componentes privativos.
-*  **Interfaz Gráfica de Escritorio (WM)**: Entre las alternativas evaluadas [Cinnamon v4](octaviotron/articulos/migracion/evaluacion/wm) es el manejador de escritorio que obtuvo la mayor calificación (Agosto 2018).
-*  **Herramientas básicas de escritorio**: Los programas que traen los sistemas operativos para funciones básicas o elementales tienen diversidad de alternativas en Software Libre, en la evaluación realizada se obtuvo una [lista de alternativas para Software Común](octaviotron/articulos/migracion/appcomunes)
+*  **Sistema Operativo**: Entre las distribuciones de GNU/Linux evaluadas (COLOCAR VINCULO AQUI), la última versión estable de Debian (9 Stretch) es la alternativa que obtuvo mejor calificación y es aquella que puede instalarse sin componentes privativos.
+*  **Interfaz Gráfica de Escritorio (WM)**: Entre las alternativas evaluadas Cinnamon v4 (COLOCAR VINCULO AQUI) es el manejador de escritorio que obtuvo la mayor calificación (Agosto 2018).
+*  **Herramientas básicas de escritorio**: Los programas que traen los sistemas operativos para funciones básicas o elementales tienen diversidad de alternativas en Software Libre, en la evaluación realizada se obtuvo una lista de alternativas para Software Común (COLOCAR VINCULO AQUI)
 
-## Software Migrable 
+## Software Migrable
 
 Esta categoría agrupa aquellos programas que pueden sustituir los productos de Software Privativo, mayormente ofreciendo las mismas características funcionales, pero usando formatos o protocolos que no pueden interoperar con los programas o sistemas que se migrarán.
 
@@ -89,11 +89,11 @@ A veces el uso de WINE requiere modificar parcial o totalmente el código fuente
 
 ### Servidor de Aplicaciones
 
-Si no es posible instalar localmente estos componentes en WINE, existe una alternativa muy poderosa que permite en casi todos los casos [usar en GNU/Linux aplicaciones que sólo funcionan en Windows](http://gnuwiki.gnu.ve/octaviotron:articulos:migracion:windowsapps) mediante el uso de un servidor de aplicaciones. 
+Si no es posible instalar localmente estos componentes en WINE, existe una alternativa muy poderosa que permite en casi todos los casos usar en GNU/Linux aplicaciones que sólo funcionan en Windows (COLOCAR VINCULO AQUI) mediante el uso de un servidor de aplicaciones. 
 
 Esta fórmula implica usar instalaciones (y obtener licencias) de Microsoft Windows pero reduce drásticamente la cantidad de máquinas con este sistema operativo, ya que se usará una sola (o unas pocas) instancias para poder operar las herramientas que sólo funcionan bajo ese ambiente.
 
-En el ANEXO 1 "[usar en GNU/Linux aplicaciones que sólo funcionan en Windows](http://gnuwiki.gnu.ve/octaviotron:articulos:migracion:windowsapps)" se explica a detalle cómo construir este servicio.
+En el ANEXO 1 "usar en GNU/Linux aplicaciones que sólo funcionan en Windows (COLOCAR VINCULO AQUI)" se explica a detalle cómo construir este servicio.
 
 ## Otros Criterios
 
@@ -108,7 +108,7 @@ Determinado por la criticidad que representa para los procesos de la organizaci�
 
 **Según su disponibilidad del Código Fuente**
 
-*  **Software Libre**: Su código fuente es compatible con la [licencia GPL](https///www.gnu.org/licenses/licenses.es.html)
+*  **Software Libre**: Su código fuente es compatible con la [licencia GPL](https://www.gnu.org/licenses/licenses.es.html)
 *  **Producto Privativo**: Software comercial del cual no se tiene acceso al Código Fuente
 *  **Desarrollo a la medida**: Software desarrollado para la organización por un tercero cuyo acceso al código fuente sea parcial o esté condicionado
 *  **Desarrollo local**: Software desarrollado por la organización del cual se tenga acceso al código fuente y opcionalmente a su documentación

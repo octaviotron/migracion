@@ -18,11 +18,11 @@ La construcción de esta unidad variará con la complejidad o el tamaño de una 
 **Herramientas Informáticas**:
 
 *  **Repositorio** actualizado diariamente de todas las distribuciones involucradas.
-*  **Wiki** para documentar o compartir anotaciones y registros. Se recomienda [DokuWiki](https///www.dokuwiki.org/dokuwiki).
+*  **Wiki** para documentar o compartir anotaciones y registros. Se recomienda [DokuWiki](https://www.dokuwiki.org/dokuwiki).
 *  **FTP/NFS** donde puedan alojarse documentos, archivos, paquetes y demás recursos digitales
-*  **Scrum** para organizar y visualizar las tareas. Se recomienda el uso de [Taiga](https///taiga.io/).
+*  **Scrum** para organizar y visualizar las tareas. Se recomienda el uso de [Taiga](https://taiga.io/).
 *  **Sistema de Tickets** para canalizar las peticiones de soporte o incidencia de bugs de los usuarios 
-*  **Hypervisor** donde levantar Máquinas Virtuales para las distintas pruebas de servicios y escritorios. Se recomienda el uso de [Proxmox](https///www.proxmox.com/en/).
+*  **Hypervisor** donde levantar Máquinas Virtuales para las distintas pruebas de servicios y escritorios. Se recomienda el uso de [Proxmox](https://www.proxmox.com/en/).
 
 Se recomienda crear en el laboratorio distintos ambientes. Un ambiente significa en este contexto, cada conjunto de equipos, sistemas y direcciones de red separados y aislados, donde se puedan realizar pruebas y cambios sin afectar la continuidad operativa de la organización.
 

@@ -1,28 +1,8 @@
 # Resistencia al Cambio y Motivación
 
-Por: Octavio Rossell Tabet, CC-BY-ND `<octavio@gnu.org.ve>`
+Por: Octavio Rossell Tabet, CC-BY-ND `<octavio.rossell@gmail.com>`
 
-Según su [definición oficial](https///www.gnu.org/philosophy/free-sw.es.html), "Software Libre" es aquel programa el cual respeta las libertades de los usuarios y otorga a quien lo usa el control de su informática y la privacidad de sus datos. Cuando se dice “usuarios”, el término se aplica indistintamente tanto a individuos, como a grupos (instituciones, organizaciones o empresas) y países.
-
-Estas libertades que se respetan a esos “usuarios” son:
-
-*  Ejecutar el programa, sin restricción geográfica, sin condicionar en su licencia la cantidad de usuarios o el tipo de hardware, sin condicionar el propósito el cual puede ser comercial o no, profesional o no.
-*  Estudiar el código y realizar modificaciones, lo cual garantiza auditar el programa y no depender de la autorización del desarrollador para mejorarlo o adaptarlo.
-*  Compartir y copiar los programas, regalando las copias o cobrando por ellas.
-*  Libertad de redistribuir copias mejoradas de los programas, con o sin costo.
-
-El Software que no es Libre se le llama “Privativo” porque priva a los usuarios y usuarias de esas libertades.
-
-Llamar al software que no es libre “Software Propietario” puede ser engañoso, pues Software Libre tiene también sus propietarios y las licencias libres defienden sus derechos de autor; estos autores, los desarrolladores de Software Libre, deciden que tú también puedes usarlo, copiarlo, estudiarlo y compartir cualquier modificación.
-
-El Software que no es Libre puede contener alguna de estas condiciones no deseadas:
-
-
-*  Restricción de funciones para el usuario: El programa tiene funciones bloqueadas o impide al usuario acceder a ellas.
-*  Extracción de datos privados: sin autorización el código de un programa privativo puede acceder a datos en el sistema y enviarlos a alguna entidad o voluntad externa.
-*  Apertura de puertas traseras: un programa privativo puede permitir la ejecución de instrucciones remotamente, vulnerando la seguridad del sistema y pudiendo añadir otras funciones para espionaje o vigilancia.
-
-No todo el Software Privativo tiene estas características indeseadas, pero pueden ocultarlas y es casi imposible y muy difícil distinguir cuál programa privativo las oculta y cual no. Para mayor información se pueden revisar el reporte de estas funciones [detectadas y demostradas](https///www.gnu.org/malware/) por la comunidad del Proyecto GNU.
+En los capítulos anteriores se definió el Software Libre a partir de sus cuatro libertades y se explicó por qué el software privativo puede restringir funciones, extraer datos u ocultar puertas traseras. Este capítulo aborda el factor humano de la migración: la resistencia al cambio y las razones para adoptar Software Libre.
 
 ## La "Resistencia al Cambio"
 
@@ -70,7 +50,7 @@ Muy frecuentemente se califica de incompleto o deficiente un programa en Softwar
 
 **Razones Legales**
 
-En el caso venezolano, las instituciones públicas tienen un conjunto de leyes que ordenan el uso (exclusivo) de Software Libre en todos sus equipos informáticos y sistemas de información y comunicación. Esto es distinto para cada país y en el caso latinoamericano se puede ver la información que publica [FSFLA](https///www.fsfla.org/ikiwiki/legis/index.es.html) al respecto.
+En el caso venezolano, las instituciones públicas tienen un conjunto de leyes que ordenan el uso (exclusivo) de Software Libre en todos sus equipos informáticos y sistemas de información y comunicación. Esto es distinto para cada país y en el caso latinoamericano se puede ver la información que publica [FSFLA](https://www.fsfla.org/ikiwiki/legis/index.es.html) al respecto.
 
 **Mas razones a favor**:
 

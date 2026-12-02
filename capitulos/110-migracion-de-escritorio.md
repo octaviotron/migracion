@@ -1,4 +1,4 @@
-#  Migración de Escritorios
+# Migración de Escritorios
 
 Para un usuario final la migración deja de ser un concepto abstracto y comienza a ser un hecho tangible después de todos los procesos anteriores. Es recomendable que todo el sistema y cada nuevo componente que se le suministre posteriormente haya pasado obligatoriamente por pruebas y se haya certificado su estabilidad para reducir al mínimo las incidencias y poder corregir cualquier falla o mejora antes de presentarse en producción.
 
