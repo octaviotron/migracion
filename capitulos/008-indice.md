@@ -30,14 +30,11 @@
 
 ## Anexos
 
-13. Cómo correr cualquier aplicación de Windows
-
-## A reubicar
-
-- Tips
+13. Cómo correr en GNU/Linux aplicaciones que sólo funcionan en Windows
 
 ## Finales
 
+- Tips
 - Glosario
 - Sobre el autor
 - Bibliografía

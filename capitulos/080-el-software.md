@@ -81,7 +81,7 @@ en estos casos se proponen dos primeras aproximaciones para resolver estos casos
 
 ### WINE
 
-Existe una capa compatibilidad con más de 20 años desarrollándose que permite la ejecución de programas desarrollados para el sistema operativo Windows en un ambiente GNU/LINUX.
+Existe una capa compatibilidad con más de 20 años desarrollándose que permite la ejecución de programas desarrollados para el sistema operativo Windows en un ambiente GNU/Linux.
 
 Esta solución, llamada WINE convierte las llamadas a APIs de los binarios privativos en llamadas POSIX, el cual es un estándar documentado que permite correr estos programas en el Sistema Operativo GNU/Linux.
 
@@ -93,7 +93,7 @@ Si no es posible instalar localmente estos componentes en WINE, existe una alter
 
 Esta fórmula implica usar instalaciones (y obtener licencias) de Microsoft Windows pero reduce drásticamente la cantidad de máquinas con este sistema operativo, ya que se usará una sola (o unas pocas) instancias para poder operar las herramientas que sólo funcionan bajo ese ambiente.
 
-En el ANEXO 1 "usar en GNU/Linux aplicaciones que sólo funcionan en Windows (COLOCAR VINCULO AQUI)" se explica a detalle cómo construir este servicio.
+En el anexo "correr en GNU/Linux aplicaciones que sólo funcionan en Windows (COLOCAR VINCULO AQUI)" se explica a detalle cómo construir este servicio.
 
 ## Otros Criterios
 

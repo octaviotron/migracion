@@ -1,4 +1,4 @@
-# Cómo usar en GNU/Linux aplicaciones que sólo funcionan en Windows
+# Cómo correr en GNU/Linux aplicaciones que sólo funcionan en Windows
 
 Cuando se comienzan a elaborar planes y estrategias para migrar el Sistema Operativo de todos los escritorios de trabajo a Software Libre, es común encontrar una gran dificultad para resolver el caso de aquellos programas que no tienen ejecutables para GNU/Linux, no pueden correr en un emulador y no se cuenta con alguna alternativa libre o sus reemplazos similares no ofrecen algunas funcionalidades requeridas o no puedan leer el histórico de los archivos creados por los usuarios.
 
@@ -6,7 +6,7 @@ Una propuesta común en la elaboración de estas estrategias consiste en usar un
 
 Tenemos entonces una variedad de programas privativos de los cuales se desconoce una receta para hacerlos correr en GNU/Linux y de lograrlo (vía WINE, por ejemplo) es posible que algunas de sus funcionalidades fallen. A esto se suman aquellos programas hechos a la medida en lenguajes privativos, con poca o ninguna documentación de su código y duramente vinculados (“cableados”, en la jerga común) con otros sistemas similares que a su vez requieren Sistemas Operativos distintos para operar y que por ser indispensables en los procesos operativos se convierten sin duda en una piedra de tranca para cualquier intento de migración.
 
-A continuación se describe una alternativa para resolver esta situación. En resumen, consiste en colocar un “escritorio central” el cual provee en una red local las “ventanas” de los programas que necesitan los usuarios, quienes en sus escritorios con GNu/Linux las pueden visualizar como una entrada mas en su menú de aplicaciones o como otro icono de acceso del escritorio.
+A continuación se describe una alternativa para resolver esta situación. En resumen, consiste en colocar un “escritorio central” el cual provee en una red local las “ventanas” de los programas que necesitan los usuarios, quienes en sus escritorios con GNU/Linux las pueden visualizar como una entrada mas en su menú de aplicaciones o como otro icono de acceso del escritorio.
 
 **El protocolo RDP**
 

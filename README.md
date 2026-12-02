@@ -14,7 +14,7 @@ El libro se organiza en partes:
 - **Primera Parte — A modo de Introducción**
 - **Segunda Parte — Antes de Migrar**
 - **Tercera Parte — Migración**
-- **Anexos** y **Finales** (Glosario, Sobre el autor, Bibliografía).
+- **Anexos** y **Finales** (Tips, Glosario, Sobre el autor, Bibliografía).
 
 Los capítulos viven en `capitulos/` (Markdown). En la raíz se publica el PDF compilado del libro.
 
