@@ -1,16 +1,23 @@
--- Filtro de estilo para Pandoc.
--- 1) Envuelve la portada (primera sección) en una página centrada vertical y horizontalmente.
--- 2) Convierte las imágenes en figuras centradas con borde negro y padding (fcolorbox).
--- 3) Quita el resaltado de sintaxis del código (tema claro uniforme).
+-- Filtro de estilo para Pandoc (Ctrl + Alt + Libre).
+-- Responsabilidades:
+--   * Código: sin resaltado de sintaxis (tema claro uniforme).
+--   * Imágenes: figuras centradas con borde negro y padding (fcolorbox).
+--   * Portada: la primera sección se centra vertical y horizontalmente en una titlepage.
 
--- 3) Sin resaltado de sintaxis
+----------------------------------------------------------------------
+-- Código: sin resaltado de sintaxis
+----------------------------------------------------------------------
 function CodeBlock(el)
   el.classes = {}
   el.attributes = {}
   return el
 end
 
--- 2) Construye una figura centrada con borde negro y padding
+----------------------------------------------------------------------
+-- Imágenes: figuras centradas con borde negro y padding
+----------------------------------------------------------------------
+
+-- Envuelve una imagen en \begin{center} \fcolorbox{black}{white}{...} \end{center}.
 local function construir_figura(img)
   return {
     pandoc.RawBlock("latex", "\\begin{center}"),
@@ -23,73 +30,71 @@ local function construir_figura(img)
   }
 end
 
--- Párrafos que solo contienen imágenes (varias imágenes juntas)
-function Para(el)
-  local imgs = {}
-  local solo = true
-  for _, inl in ipairs(el.content) do
-    if inl.t == "Image" then
-      table.insert(imgs, inl)
-    elseif inl.t == "Space" or inl.t == "SoftBreak" then
-      -- ignorar espacios y saltos suaves
-    else
-      solo = false
-      break
-    end
-  end
-  if not solo or #imgs == 0 then
-    return nil
-  end
+-- Expande una lista de imágenes en sus figuras correspondientes.
+local function envolver_imagenes(imgs)
   local res = {}
   for _, img in ipairs(imgs) do
-    for _, b in ipairs(construir_figura(img)) do
-      table.insert(res, b)
+    for _, bloque in ipairs(construir_figura(img)) do
+      table.insert(res, bloque)
     end
   end
   return res
 end
 
--- Figuras implícitas (una imagen sola en su párrafo)
+-- Párrafos que solo contienen imágenes (varias imágenes juntas).
+function Para(el)
+  local imgs = {}
+  for _, inl in ipairs(el.content) do
+    if inl.t == "Image" then
+      table.insert(imgs, inl)
+    elseif inl.t ~= "Space" and inl.t ~= "SoftBreak" then
+      return nil
+    end
+  end
+  if #imgs == 0 then
+    return nil
+  end
+  return envolver_imagenes(imgs)
+end
+
+-- Figuras implícitas (una imagen sola en su párrafo).
 function Figure(el)
   local imgs = {}
-  local function recolectar(bloques)
-    for _, b in ipairs(bloques) do
-      if b.t == "Plain" or b.t == "Para" then
-        for _, inl in ipairs(b.content) do
-          if inl.t == "Image" then
-            table.insert(imgs, inl)
-          end
+  for _, bloque in ipairs(el.content) do
+    if bloque.t == "Plain" or bloque.t == "Para" then
+      for _, inl in ipairs(bloque.content) do
+        if inl.t == "Image" then
+          table.insert(imgs, inl)
         end
       end
     end
   end
-  recolectar(el.content)
   if #imgs == 0 then
     return nil
   end
-  local res = {}
-  for _, img in ipairs(imgs) do
-    for _, b in ipairs(construir_figura(img)) do
-      table.insert(res, b)
-    end
-  end
-  return res
+  return envolver_imagenes(imgs)
 end
 
--- 1) Portada: título y subtítulo como párrafos centrados (evita que titlesec
---    justifique los títulos e ignore el centrado), dentro de un titlepage
---    con centrado vertical.
-local h1_count = 0
-local subtitle_done = false
+----------------------------------------------------------------------
+-- Portada: la primera sección se centra vertical y horizontalmente
+----------------------------------------------------------------------
 
+-- Convierte un encabezado en un párrafo con un estilo de fuente dado,
+-- evitando que titlesec justifique el título e ignore el centrado.
 local function como_parrafo(el, fuente)
-  local res = { pandoc.RawInline("latex", "{" .. fuente .. " ") }
+  local res = { pandoc.RawInline("latex", "\\begingroup" .. fuente .. " ") }
   for _, inl in ipairs(el.content) do
     table.insert(res, inl)
   end
-  table.insert(res, pandoc.RawInline("latex", "\\par}"))
+  table.insert(res, pandoc.RawInline("latex", "\\par\\endgroup"))
   return pandoc.Para(res)
 end
+
+-- La portada ocupa el primer capítulo (libro/0-10-portada.md). Se detecta por la
+-- posición de los encabezados: el primer H1 abre la titlepage y el segundo H1 la
+-- cierra (dando paso a la Dedicatoria).
+local h1_count = 0
+local subtitulo_hecho = false
 
 function Header(el)
   if el.level == 1 then
@@ -108,8 +113,8 @@ function Header(el)
         el
       }
     end
-  elseif el.level == 2 and not subtitle_done then
-    subtitle_done = true
+  elseif el.level == 2 and not subtitulo_hecho then
+    subtitulo_hecho = true
     return {
       como_parrafo(el, "\\Large\\bfseries"),
       pandoc.RawBlock("latex", "\\vspace{2em}")

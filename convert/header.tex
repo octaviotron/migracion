@@ -16,7 +16,6 @@
 \usepackage{pagecolor}
 \definecolor{fondo}{RGB}{240,240,240}   % gris #F0F0F0
 \definecolor{texto}{RGB}{17,17,17}      % casi negro
-\definecolor{titulo}{RGB}{17,17,17}     % casi negro
 \definecolor{borde}{RGB}{90,90,90}      % gris oscuro (bordes de cajas)
 \pagecolor{fondo}
 \color{texto}
@@ -27,12 +26,11 @@
 % ---------- Títulos ----------
 \usepackage{titlesec}
 \newcommand{\sectionbreak}{\clearpage}   % cada capítulo en página nueva
-\titleformat{\section}[block]{\LARGE\bfseries\color{titulo}}{}{0pt}{\centering}
-\titleformat{\subsection}{\Large\bfseries\color{titulo}}{}{0pt}{}
-\titleformat{\subsubsection}{\large\bfseries\color{titulo}}{}{0pt}{}
+\titleformat{\section}[block]{\LARGE\bfseries\color{texto}}{}{0pt}{\centering}
+\titleformat{\subsection}{\Large\bfseries\color{texto}}{}{0pt}{}
+\titleformat{\subsubsection}{\large\bfseries\color{texto}}{}{0pt}{}
 
 % ---------- Cajas de texto (código y citas) ----------
-\usepackage{fancyvrb}
 \usepackage{fvextra}
 \usepackage{etoolbox}
 \RecustomVerbatimEnvironment{verbatim}{Verbatim}{
