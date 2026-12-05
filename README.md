@@ -95,32 +95,22 @@ Tips, Glosario, Sobre el autor y Bibliografía.
 
 ## Edición y compilación
 
-El manuscrito se edita en Markdown, capítulo a capítulo. Para compilar el libro en un único
-PDF se procesan los capítulos de `libro/` con Pandoc:
+El manuscrito se edita en Markdown, capítulo a capítulo, en `libro/`. Para generar el PDF del
+libro —con la portada y el estilo aplicados— ejecuta desde la raíz del repositorio:
 
 ```bash
-pandoc --file-scope \
-  --resource-path=libro \
-  --lua-filter=convert/drop-hrule.lua \
-  -V lang=es \
-  -V geometry:margin=1in \
-  --pdf-engine=xelatex \
-  -M title-meta="Ctrl + Alt + Libre" \
-  -M author-meta="Octavio Rossell Tabet" \
-  libro/*.md -o convert/ctrl-alt-libre.pdf
+./crear_libro.sh
 ```
 
-Cada opción:
+El resultado se escribe en `convert/ctrl-alt-libre.pdf`. El script `crear_libro.sh` hace tres pasos:
 
-- `--file-scope` — procesa cada capítulo por separado, de modo que las notas al pie que se
-  repiten entre capítulos (los `[^cap-N]`) no choquen entre sí.
-- `--resource-path=libro` — resuelve las imágenes referenciadas como `imgs/…`.
-- `--lua-filter=convert/drop-hrule.lua` — elimina los separadores `______________` que en el
-  código fuente delimitan el bloque de notas de cada capítulo, para que no aparezcan como líneas
-  sueltas en el PDF.
-- `--pdf-engine=xelatex` — compila con soporte completo de Unicode (acentos, `—`, `“…”`).
-- `-M title-meta` y `-M author-meta` — fijan los metadatos del PDF (título y autor) sin
-  añadir una portada duplicada (la portada ya está en el capítulo 0-10).
+1. **Compila** los capítulos de `libro/` con Pandoc (`--file-scope`, los filtros
+   `convert/drop-hrule.lua` y `convert/estilo.lua`, y el estilo `convert/header.tex`).
+2. **Genera la portada** convirtiendo `libro/imgs/portada.jpg` a una página PDF de tamaño carta
+   (estirada).
+3. **Une** la portada con el libro y fija los metadatos (título y autor) con Ghostscript.
+
+Requisitos: Pandoc, XeLaTeX, ImageMagick (`convert` o `magick`) y Ghostscript (`gs`).
 
 ## Licencia
 
