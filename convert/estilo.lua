@@ -76,27 +76,43 @@ function Figure(el)
   return res
 end
 
--- 1) Portada: envolver la primera sección en una página centrada.
---    Con --file-scope la función Pandoc no se aplica, así que se usa estado
---    acumulado en el filtro de encabezados. Se usa titlepage para centrar
---    verticalmente sin producir una página en blanco.
+-- 1) Portada: título y subtítulo como párrafos centrados (evita que titlesec
+--    justifique los títulos e ignore el centrado), dentro de un titlepage
+--    con centrado vertical.
 local h1_count = 0
-function Header(el)
-  if el.level ~= 1 then
-    return nil
+local subtitle_done = false
+
+local function como_parrafo(el, fuente)
+  local res = { pandoc.RawInline("latex", "{" .. fuente .. " ") }
+  for _, inl in ipairs(el.content) do
+    table.insert(res, inl)
   end
-  h1_count = h1_count + 1
-  if h1_count == 1 then
+  table.insert(res, pandoc.RawInline("latex", "\\par}"))
+  return pandoc.Para(res)
+end
+
+function Header(el)
+  if el.level == 1 then
+    h1_count = h1_count + 1
+    if h1_count == 1 then
+      return {
+        pandoc.RawBlock("latex",
+          "\\begin{titlepage}\n\\thispagestyle{plain}\n\\centering\n\\vspace*{\\fill}"),
+        como_parrafo(el, "\\LARGE\\bfseries"),
+        pandoc.RawBlock("latex", "\\vspace{1.5em}")
+      }
+    elseif h1_count == 2 then
+      return {
+        pandoc.RawBlock("latex",
+          "\\vspace*{\\fill}\n\\end{titlepage}\n\\setcounter{page}{2}"),
+        el
+      }
+    end
+  elseif el.level == 2 and not subtitle_done then
+    subtitle_done = true
     return {
-      pandoc.RawBlock("latex",
-        "\\begin{titlepage}\n\\thispagestyle{plain}\n\\centering"),
-      el
-    }
-  elseif h1_count == 2 then
-    return {
-      pandoc.RawBlock("latex",
-        "\\end{titlepage}\n\\setcounter{page}{2}"),
-      el
+      como_parrafo(el, "\\Large\\bfseries"),
+      pandoc.RawBlock("latex", "\\vspace{2em}")
     }
   end
 end

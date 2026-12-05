@@ -33,9 +33,12 @@
 
 % ---------- Cajas de texto (código y citas) ----------
 \usepackage{fancyvrb}
+\usepackage{fvextra}
 \usepackage{etoolbox}
 \RecustomVerbatimEnvironment{verbatim}{Verbatim}{
   frame=single,
+  breaklines=true,
+  breakanywhere=true,
   rulecolor=\color{borde},
   framesep=2em,
   formatcom=\color{texto}
