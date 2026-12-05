@@ -1,0 +1,58 @@
+% =====================================================================
+% Ctrl + Alt + Libre — estilo de compilación (tema claro)
+% Reglas de estilo del PDF. Se inyecta con: -H convert/header.tex
+% =====================================================================
+
+% ---------- Tipografía sans (más gruesa) ----------
+\renewcommand{\familydefault}{\sfdefault}
+\setsansfont{Latin Modern Sans}[FakeBold=2]
+
+% ---------- Interlineado 1.5 ----------
+\usepackage{setspace}
+\onehalfspacing
+
+% ---------- Colores: fondo gris claro, texto oscuro ----------
+\usepackage{xcolor}
+\usepackage{pagecolor}
+\definecolor{fondo}{RGB}{240,240,240}   % gris #F0F0F0
+\definecolor{texto}{RGB}{17,17,17}      % casi negro
+\definecolor{titulo}{RGB}{17,17,17}     % casi negro
+\definecolor{borde}{RGB}{90,90,90}      % gris oscuro (bordes de cajas)
+\pagecolor{fondo}
+\color{texto}
+
+% ---------- Numeración de páginas (comienza en la portada) ----------
+\pagestyle{plain}
+
+% ---------- Títulos ----------
+\usepackage{titlesec}
+\newcommand{\sectionbreak}{\clearpage}   % cada capítulo en página nueva
+\titleformat{\section}[block]{\LARGE\bfseries\color{titulo}}{}{0pt}{\centering}
+\titleformat{\subsection}{\Large\bfseries\color{titulo}}{}{0pt}{}
+\titleformat{\subsubsection}{\large\bfseries\color{titulo}}{}{0pt}{}
+
+% ---------- Cajas de texto (código y citas) ----------
+\usepackage{fancyvrb}
+\usepackage{etoolbox}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{
+  frame=single,
+  rulecolor=\color{borde},
+  framesep=2em,
+  formatcom=\color{texto}
+}
+% margen superior de separación de una línea antes de cada caja
+\BeforeBeginEnvironment{verbatim}{\vspace{\baselineskip}}
+
+% ---------- Imágenes: centradas, borde negro grueso, padding 1 carácter ----------
+\setlength{\fboxrule}{2pt}   % grosor del borde
+\setlength{\fboxsep}{1em}    % padding de 1 carácter
+
+% ---------- Notas al pie ----------
+% mayor separación respecto del cuerpo
+\setlength{\skip\footins}{24pt}
+% mayor distancia entre el número de la nota y su contenido
+\makeatletter
+\renewcommand{\@makefntext}[1]{%
+  \parindent 1em\noindent
+  \hb@xt@2.5em{\hss\@makefnmark}#1}
+\makeatother
