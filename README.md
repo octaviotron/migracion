@@ -30,8 +30,7 @@ referencias al material del Proyecto GNU.
 ## Estado del manuscrito
 
 El manuscrito está redactado por completo: los 23 capítulos, los preliminares, los finales y
-los dos anexos tienen contenido final. Quedan pendientes menores de revisión, que se registran
-y gestionan en [`referencias/resumen_de_capitulos.md`](referencias/resumen_de_capitulos.md).
+los dos anexos tienen contenido final. Quedan pendientes menores de revisión.
 
 ## Estructura del libro
 
@@ -93,37 +92,10 @@ Tips, Glosario, Sobre el autor y Bibliografía.
 - Plantilla de Método de Evaluación
 - Distribuciones GNU/Linux a la medida
 
-## Estructura del repositorio
-
-| Ruta | Contenido |
-| :--- | :--- |
-| `libro/` | Los capítulos del libro en Markdown (copia viva y única). |
-| `libro/imgs/` | Capturas e imágenes referenciadas desde los capítulos. |
-| `libro/plantillas/` | Matrices de evaluación en hoja de cálculo (`.ods`) que acompañan al anexo de la plantilla. |
-| `referencias/` | Material de trabajo interno (no publicado): fuentes, matrices e informes originales y guías de edición. |
-| `referencias/resumen_de_capitulos.md` | Estado y contenido real de cada capítulo (referencia de edición). |
-| `referencias/voz_del_autor.md` | Guía de estilo y voz del autor para mantener la coherencia del texto. |
-| `referencias/evaluacion/` | Matrices de evaluación (M001–M003) e informes de las dos primeras etapas (BCV01/BCV02). |
-| `referencias/informes/` | Informes de la tercera etapa (BCV03): levantamiento, diseño, instalación y parametrización. |
-| `referencias/distro/` | Receta y recursos para construir una distribución a la medida (fuente del anexo 6-20). |
-
-## Convenciones editoriales
-
-- **Referencias y enlaces:** las referencias cruzadas y las URL externas se escriben como
-  notas al pie Pandoc —`[^id]` en el cuerpo y `[^id]: referencia` al final de cada capítulo—.
-  Las referencias a capítulos usan `[^cap-N]` ("ver el capítulo N — Título"); las URL externas
-  usan identificadores descriptivos.
-- **Tratamiento del lector:** segunda persona "tú" (nunca "usted").
-- **Autoría y licencia:** solo en Portada (0-10) y Sobre el autor (5-30); ningún capítulo
-  lleva byline.
-- **Imágenes:** referenciadas como `![…](imgs/…)`, sin nota al pie.
-- **Recomendación de software:** solo software libre; cuando no hay alternativa libre, se
-  advierte de forma explícita.
 
 ## Edición y compilación
 
-El manuscrito se edita en Markdown, capítulo a capítulo. El orden de lectura y el estado de
-cada capítulo se mantienen en [`referencias/resumen_de_capitulos.md`](referencias/resumen_de_capitulos.md).
+El manuscrito se edita en Markdown, capítulo a capítulo.
 
 Para compilar el libro en un único documento, los capítulos se concatenan y se procesan con
 Pandoc usando `--file-scope` (varios capítulos definen los mismos identificadores `[^cap-N]`):
